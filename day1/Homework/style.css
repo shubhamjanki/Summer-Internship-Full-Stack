@@ -1,0 +1,40 @@
+*{
+    margin: 2px;
+    padding: 0px;
+}
+#sidebar{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border:solid black 2px;
+    height: 700px;
+    width: 400px;
+    
+
+}
+#main{
+    height: 700px;
+
+}
+#sidebox{
+    margin: 5px;
+    padding: 5px;
+    height: 100px;
+    width: 380px;
+    border:solid black 2px; 
+    position: relative;   
+} 
+#container{
+    margin: 0px;    
+    display: flex;         
+    justify-content: baseline;    
+    align-items: baseline;
+
+}  
+.card{
+    border:solid black 2px;
+    height:500px;
+    margin: 50px;
+    width: 500px;
+}
