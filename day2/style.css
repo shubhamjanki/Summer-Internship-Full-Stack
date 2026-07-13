@@ -1,0 +1,14 @@
+.periods:hover {
+    background-color:yellow;
+}
+
+td:hover{
+    background-color: aqua          ;
+}
+th {
+  font-size: 16px;      /* Adjusts heading text size */
+  width: 150px;        /* Fixes the width of the header */
+  height: 40px;        /* Fixes the height of the header */
+  padding: .5px;       /* Adjusts the inner spacing */
+}
+    
